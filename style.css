@@ -1,0 +1,239 @@
+body{
+    margin: 0px; 
+}
+
+.menu {
+    position: fixed; /*Fixa a posição do menu*/
+    width: 100%;
+    background-color: green;
+}
+
+.menu ul{
+    list-style-type: none; /*Remove os pontos da lista*/
+    gap: 2rem; 
+    display: flex; /*Coloca lista lado a lado*/
+    justify-self: center; /*Centraliza a lista*/
+}
+
+
+.menu a{
+    text-decoration: none; /*Remove sublinhado da lista*/
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    font-size: 1.25rem;
+}
+
+.menu a:hover{
+    background-color: white;
+    border-radius: 6px; /*Borda ao passar o mouse sobre*/
+    color: green;
+    padding: 0.3rem;
+}
+
+.container {
+    display: flex; /*Organizando os itens na tela*/
+    justify-content: space-between; /*Adicionando espaço entre os itens*/
+}
+
+.container h1{
+    margin-top: 12.5rem;
+    margin-left: 1.25rem;
+    text-align: justify;
+    font-size: 5rem;
+}
+
+.destaque{
+    color: green;
+}
+
+.container .img img{
+    width: 25rem;
+    height: 25rem;
+    margin-top: 9rem;
+    margin-right: 9rem;
+    border: solid green 0.6rem;
+    border-radius: 50%; 
+}
+
+/*Estilizando os itens que estão dentro da classe text-box:*/
+.text-box{ 
+    margin-left: 6.25rem;
+    text-align: center;
+}
+
+.icons img{
+    width: 3rem;
+    padding: 0.6rem;
+}
+
+.titulo h1{
+    margin: 0px;
+    padding-top: 4rem;
+    text-align: center;
+    color: green;
+    font-size: 2rem;
+
+}
+
+.container .bloco{
+    font-size: 1.5rem;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 1rem;
+    padding: 1rem;
+    text-align: justify;
+}
+
+.img2{
+    display: grid; /*Imagem lado a lado*/
+    grid-template-columns: repeat(2,1fr); /*Dividindo as imagens em coluna*/
+    padding: 4rem;
+}
+
+.img2 img{
+    width: 14rem;
+    height: 19rem;
+    margin-top: 4rem;
+    margin-right: 1.25rem;
+    margin-left: 1.25rem;
+    margin-bottom: 1rem;
+    border: solid green 5px; /*Margem ao redor da imagem*/
+    border-radius: 4px;
+}
+
+@media only screen and (max-width: 767px) {
+    .menu ul{
+        display: flex;
+        gap: 1.25rem;
+    }
+    .container {
+        display: grid; /*Alterando a posição das imagens e texto ao reduzir a tela */
+}
+    /*Ajustando a imagem centralizada:*/
+    .container .img{
+        display: flex;
+        justify-content: center;
+    }
+
+    .container .img img{
+        margin: 2rem auto 0 auto;
+    } 
+}
+
+#icons img{
+    height: 50px;
+    margin: 20px;
+    margin-top: 40px;
+    padding: 0.125rem;
+}
+
+#icons{
+    display: flex; /*Flexibilizando a localização dos ícones.*/
+    justify-content: center;
+    margin: 5px;
+}
+
+.tabela{
+    padding: 3px;
+    display: flex; /*Flexibilizando a tabela*/
+    justify-content: center; /*Centralizando a tabela*/
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+}
+
+.tabela td{
+    box-shadow: 0px 2px 10px green; /*Inserindo sombra entre as células da tabela*/
+    padding: 0.7rem;
+    background-color:  green;
+}
+
+.tabela a{
+    text-decoration: none; /*Removendo o sublinhado do link*/
+    color: white;
+}
+
+.tabela a:hover{
+    font-style: italic; /*Link italico ao passar o mouse sobre ele*/
+}
+
+#container{
+    padding-top:200px;
+    margin: 0;
+    text-align: center;
+    color: green;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#container h1{
+    font-size: 30px;
+    margin: 5px;
+    padding: 5px;
+}
+
+#form{
+    height: 100vh; /*Centralizar o formulario na tela*/
+    padding: 1.25px;
+    display: flex; /*Ajustar o formulario na tela*/
+    justify-content: center; /*Centralizar o formulario na tela*/
+    align-items: center; /*Ajustar o formulario na tela*/
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+}
+
+#form form{
+    box-shadow:  0px 4px 3rem green; /*Inserindo sombra ao redor do formulario*/
+    padding: 0.625rem;
+    background-color: green;
+}
+
+label{
+    display: block; /*Ajustando os itens do formulário um abaixo do outro*/
+    margin-bottom: 0.3rem;
+    margin-top: 0.6rem;
+}
+
+/*Ajustando a caixa onde insere os textos: */
+#form input{
+    border: solid 1px white;
+    box-shadow: 0px 0px 1px 1px rgb(61, 60, 60);
+}
+
+/*Ajustando a caixa onde insere os textos: */
+#form textarea{
+    border: solid 1px white;
+    box-shadow: 0px 0px 1px 1px rgb(61, 60, 60);
+}
+
+#form h2{
+    padding: 2px;
+    margin: 5px;
+    text-align: center;
+}
+
+button{
+    color:green;
+    border: solid 1px white;
+    box-shadow: 0px 0px 1px 1px rgb(61, 60, 60);
+    background-color: white;
+    text-align: center;
+    padding: 4px 15px;
+    border: none;
+}
+
+button:hover{
+    font-weight: bold;
+    color: rgb(61, 60, 60);
+}
+
+#mensagem{
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 2px;
+    margin-top: 10px;
+    font-style: italic;
+    height: 10px;
+    font-size: 13px;
+}
+
+
+
